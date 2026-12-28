@@ -1,0 +1,11 @@
+.git
+**/node_modules
+**/.angular
+**/__pycache__
+**/.venv
+**/.env
+**/.secret_key
+**/*.sqlite3
+backend/staticfiles
+backend/web
+README.md
