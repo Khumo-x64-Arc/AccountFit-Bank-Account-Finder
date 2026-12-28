@@ -73,6 +73,9 @@ These lower the risk but don't remove it. The model can still misread a fact, so
 
 ## Database
 
+<p align ="center">
+ <img src ="external/postgresql.jpeg" alt = "PostgreSQL logo" height = 130>
+</p>
 SQLite by default, in `backend/db.sqlite3`. For PostgreSQL set `DATABASE_URL=postgres://user:password@host/name` before `migrate`.
 
 | Table | Holds |
