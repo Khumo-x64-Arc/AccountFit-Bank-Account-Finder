@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://accountfit.onrender.com/"><img src="external/live-demo.svg" alt="Live demo" height="40"></a>
-  <a href="https://render.com/deploy?repo=https://github.com/Khumo-x64-Arc/AccountFit-Bank-Account-Finder"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="40"></a>
 </p>
 
 <p align="center">
@@ -22,7 +21,7 @@
   <a href="#how-it-works">How it works</a> ·
   <a href="#file-structure">File structure</a> ·
   <a href="#run-it-on-your-computer">Run it</a> ·
-  <a href="#deploy-to-render">Deploy</a> ·
+  <a href="#deployment">Deploy</a> ·
   <a href="#api">API</a>
 </p>
 
