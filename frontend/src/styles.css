@@ -1,0 +1,35 @@
+@import '@fontsource-variable/geist/index.css';
+@import '@fontsource-variable/figtree/index.css';
+
+/* Two themes: .light (landing, log in) and .dark (the app). */
+:root { --green: #1ed760; --focus: #1ed760; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: #fafafa; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; text-align: start; }
+button:disabled { cursor: default; opacity: .55; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.light { --focus: #0070f3; color-scheme: light; font-family: 'Geist Variable', system-ui, sans-serif; color: #171717; background: #fafafa; min-height: 100dvh; }
+.dark { color-scheme: dark; font-family: 'Figtree Variable', system-ui, sans-serif; color: #fff; background: #000; }
+.dark .muted { color: #b3b3b3; }
+.light .muted { color: #595959; }
+
+.pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 22px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+.dark .pill { background: #fff; color: #000; }
+.dark .pill.quiet { background: transparent; color: #fff; border: 1px solid #7c7c7c; }
+.dark .pill.go { background: var(--green); }
+.light .pill { background: #171717; color: #fff; }
+.light .pill.quiet { background: #fff; color: #171717; border: 1px solid #e0e0e0; }
+.error { font-weight: 500; }
+.dark .error { color: #ff9d9d; }
+.light .error { color: #c50000; }
+@media (hover: hover) {
+  .dark .pill:hover:not(:disabled) { transform: scale(1.03); }
+  .light .pill:hover { background: #383838; }
+  .light .pill.quiet:hover { background: #f2f2f2; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

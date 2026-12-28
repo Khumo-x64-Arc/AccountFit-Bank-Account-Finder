@@ -1,0 +1,11060 @@
+{
+ "as_of": "2026-08",
+ "curves": {
+  "absaC": [
+   0.006666666666666667,
+   0.021666666666666667,
+   0.041666666666666664,
+   0.20833333333333334,
+   1
+  ],
+  "absaD": [
+   0.03333333333333333,
+   0.1,
+   0.1111111111111111,
+   0.3333333333333333,
+   1
+  ],
+  "ebG": [
+   0.075,
+   0.15,
+   0.3,
+   0.5,
+   1
+  ],
+  "ebF": [
+   0.05,
+   0.1,
+   0.2,
+   0.5,
+   1
+  ],
+  "ebT": [
+   0.125,
+   0.25,
+   0.5,
+   0.75,
+   1
+  ],
+  "ucD": [
+   0.1,
+   0.15,
+   0.2,
+   0.4,
+   1
+  ],
+  "ucC": [
+   0.1,
+   0.15,
+   0.2,
+   0.5,
+   1
+  ],
+  "ucV": [
+   0.13333333333333333,
+   0.2,
+   0.26666666666666666,
+   0.5,
+   1
+  ],
+  "ucFD": [
+   0.1,
+   0.15,
+   0.3,
+   0.5,
+   1
+  ],
+  "ucFC": [
+   0.06,
+   0.09,
+   0.18,
+   0.3,
+   1
+  ],
+  "ucSC": [
+   0.25,
+   0.4,
+   0.5,
+   0.7,
+   1
+  ],
+  "ucSD": [
+   0.2,
+   0.4,
+   0.48,
+   0.6,
+   1
+  ],
+  "gbG": [
+   0.01,
+   0.016666666666666666,
+   0.06666666666666667,
+   0.16666666666666666,
+   0.6666666666666666
+  ],
+  "gbS": [
+   0.15,
+   0.25,
+   0.5,
+   0.6,
+   1
+  ],
+  "gbT": [
+   0,
+   0,
+   0.16666666666666666,
+   0.3333333333333333,
+   1
+  ],
+  "est": [
+   0.09288888888888887,
+   0.1618888888888889,
+   0.26751851851851854,
+   0.4594444444444444,
+   1
+  ]
+ },
+ "accounts": [
+  {
+   "slug": "disc-gold-payt",
+   "bank": "Discovery",
+   "name": "Gold Transaction (pay as you transact)",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 35,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 10% off"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 0.6%"
+    ],
+    [
+     "Monthly fee",
+     "R35"
+    ]
+   ],
+   "rules": {
+    "fee": 35,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.006
+    ],
+    "tx": {
+     "own": [
+      "h",
+      5,
+      2.85
+     ],
+     "other": [
+      "h",
+      5,
+      2.85
+     ],
+     "till": 2,
+     "deb": 3.75,
+     "eft": 2.75,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.1,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "disc-gold",
+   "bank": "Discovery",
+   "name": "Gold Transaction (bundled)",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 170,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 25% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Access at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.5% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R170"
+    ]
+   ],
+   "rules": {
+    "fee": 170,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "n",
+      4,
+      5,
+      2.85
+     ],
+     "other": [
+      "n",
+      4,
+      5,
+      2.85
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.25,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.005,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-gold-suite",
+   "bank": "Discovery",
+   "name": "Gold Suite",
+   "min_annual_income": 100000,
+   "max_annual_income": null,
+   "monthly_fee": 250,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R100,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, Woolworths (healthy items only), on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks, Dis-Chem (healthy items only)"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Dis-Chem (healthy items only)"
+    ],
+    [
+     "Fuel",
+     "Up to 10% back: bp, Shell, on up to R1,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Up to 10% back"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on an Apple Watch over 24 months (needs Vitality Health and exercise goals)"
+    ],
+    [
+     "Local flights",
+     "Up to 25% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Access at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.5% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R250"
+    ]
+   ],
+   "rules": {
+    "fee": 250,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "n",
+      4,
+      5,
+      2.85
+     ],
+     "other": [
+      "n",
+      4,
+      5,
+      2.85
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "est"
+      ],
+      "woolworths": [
+       0.15,
+       "est"
+      ]
+     },
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": {
+      "clicks": [
+       0.15,
+       "est"
+      ],
+      "dischem": [
+       0.15,
+       "est"
+      ]
+     },
+     "careQ": 1,
+     "baby": {
+      "dischem": [
+       0.15,
+       "est"
+      ]
+     },
+     "fuel": {
+      "bp": [
+       0.1,
+       "est"
+      ],
+      "shell": [
+       0.1,
+       "est"
+      ]
+     },
+     "ride": [
+      0.1,
+      "est"
+     ],
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.25,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.005,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-plat-payt",
+   "bank": "Discovery",
+   "name": "Platinum Transaction (pay as you transact)",
+   "min_annual_income": 350000,
+   "max_annual_income": null,
+   "monthly_fee": 80,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R350,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 10% off"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.1%"
+    ],
+    [
+     "Monthly fee",
+     "R80"
+    ]
+   ],
+   "rules": {
+    "fee": 80,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.011
+    ],
+    "tx": {
+     "own": [
+      "h",
+      5,
+      2.85
+     ],
+     "other": [
+      "h",
+      5,
+      2.85
+     ],
+     "till": 2,
+     "deb": 3.75,
+     "eft": 2.75,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.1,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "disc-plat",
+   "bank": "Discovery",
+   "name": "Platinum Transaction (bundled)",
+   "min_annual_income": 350000,
+   "max_annual_income": null,
+   "monthly_fee": 270,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R350,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 35% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "The Lounge in South Africa: 2 domestic and 1 international visit a year"
+    ],
+    [
+     "General card spend",
+     "Up to 0.5% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R270"
+    ]
+   ],
+   "rules": {
+    "fee": 270,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "n",
+      8,
+      5,
+      2.85
+     ],
+     "other": [
+      "n",
+      8,
+      5,
+      2.85
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.35,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.005,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-plat-suite",
+   "bank": "Discovery",
+   "name": "Platinum Suite",
+   "min_annual_income": 350000,
+   "max_annual_income": null,
+   "monthly_fee": 340,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R350,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 25% back: Checkers, Woolworths (healthy items only), on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 25% back: Clicks, Dis-Chem (healthy items only)"
+    ],
+    [
+     "Baby essentials",
+     "Up to 25% back: Dis-Chem (healthy items only)"
+    ],
+    [
+     "Fuel",
+     "Up to 15% back: bp, Shell, on up to R1,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Up to 15% back"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on an Apple Watch over 24 months (needs Vitality Health and exercise goals)"
+    ],
+    [
+     "Local flights",
+     "Up to 35% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "The Lounge in South Africa: 2 domestic and 1 international visit a year"
+    ],
+    [
+     "General card spend",
+     "Up to 0.67% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R340"
+    ]
+   ],
+   "rules": {
+    "fee": 340,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "n",
+      8,
+      5,
+      2.85
+     ],
+     "other": [
+      "n",
+      8,
+      5,
+      2.85
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.25,
+       "est"
+      ],
+      "woolworths": [
+       0.25,
+       "est"
+      ]
+     },
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": {
+      "clicks": [
+       0.25,
+       "est"
+      ],
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "careQ": 1,
+     "baby": {
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "fuel": {
+      "bp": [
+       0.15,
+       "est"
+      ],
+      "shell": [
+       0.15,
+       "est"
+      ]
+     },
+     "ride": [
+      0.15,
+      "est"
+     ],
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.35,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.0067,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-black-payt",
+   "bank": "Discovery",
+   "name": "Black Transaction (pay as you transact)",
+   "min_annual_income": 850000,
+   "max_annual_income": null,
+   "monthly_fee": 135,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R850,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 10% off"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "6 visits a year to lounges worldwide"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.1%"
+    ],
+    [
+     "Monthly fee",
+     "R135"
+    ]
+   ],
+   "rules": {
+    "fee": 135,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.011
+    ],
+    "tx": {
+     "own": [
+      "h",
+      5,
+      2.85
+     ],
+     "other": [
+      "h",
+      5,
+      2.85
+     ],
+     "till": 2,
+     "deb": 3.75,
+     "eft": 2.75,
+     "ip": "disc",
+     "ipFree": 0,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.1,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "disc-black",
+   "bank": "Discovery",
+   "name": "Black Transaction (bundled)",
+   "min_annual_income": 850000,
+   "max_annual_income": null,
+   "monthly_fee": 375,
+   "overdraft_fee": 55,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R850,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 50% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "10% off"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Up to 12 domestic and 4 international Lounge visits, plus 6 worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 0.5% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R375"
+    ]
+   ],
+   "rules": {
+    "fee": 375,
+    "yearly": 0,
+    "overdraft": 55,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 30,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": null,
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": null,
+     "careQ": 1,
+     "baby": null,
+     "fuel": null,
+     "ride": null,
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.5,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.1,
+       0
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.005,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-black-suite",
+   "bank": "Discovery",
+   "name": "Black Suite",
+   "min_annual_income": 850000,
+   "max_annual_income": null,
+   "monthly_fee": 605,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R850,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 25% back: Checkers, Woolworths (healthy items only), on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 25% back: Clicks, Dis-Chem (healthy items only)"
+    ],
+    [
+     "Baby essentials",
+     "Up to 25% back: Dis-Chem (healthy items only)"
+    ],
+    [
+     "Fuel",
+     "Up to 15% back: bp, Shell, on up to R1,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Up to 15% back"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on an Apple Watch over 24 months (needs Vitality Health and exercise goals)"
+    ],
+    [
+     "Local flights",
+     "Up to 50% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "Up to 25% off, first 2 bookings a year, then 10%"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Up to 24 domestic and 8 international Lounge visits, plus 6 worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 0.67% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R605"
+    ]
+   ],
+   "rules": {
+    "fee": 605,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 30,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.25,
+       "est"
+      ],
+      "woolworths": [
+       0.25,
+       "est"
+      ]
+     },
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": {
+      "clicks": [
+       0.25,
+       "est"
+      ],
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "careQ": 1,
+     "baby": {
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "fuel": {
+      "bp": [
+       0.15,
+       "est"
+      ],
+      "shell": [
+       0.15,
+       "est"
+      ]
+     },
+     "ride": [
+      0.15,
+      "est"
+     ],
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.5,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.25,
+       "est"
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.0067,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "disc-purple-suite",
+   "bank": "Discovery",
+   "name": "Purple Suite",
+   "min_annual_income": 2500000,
+   "max_annual_income": null,
+   "monthly_fee": 730,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R2,500,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 50% back: Checkers, Woolworths (healthy items only), on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 25% back: Clicks, Dis-Chem (healthy items only)"
+    ],
+    [
+     "Baby essentials",
+     "Up to 25% back: Dis-Chem (healthy items only)"
+    ],
+    [
+     "Fuel",
+     "Up to 15% back: bp, Shell, on up to R1,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Up to 15% back"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on an Apple Watch over 24 months (needs Vitality Health and exercise goals)"
+    ],
+    [
+     "Local flights",
+     "Up to 50% off, first 6 flights a year, then 10%"
+    ],
+    [
+     "International flights",
+     "Up to 50% off, first 2 bookings a year, then 10%"
+    ],
+    [
+     "Accommodation and car hire",
+     "10% to 25% off hotels and car hire"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited local and worldwide lounge visits"
+    ],
+    [
+     "General card spend",
+     "Up to 0.67% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.1% to 1.6%"
+    ],
+    [
+     "Monthly fee",
+     "R730 plus R4,250 a year"
+    ]
+   ],
+   "rules": {
+    "fee": 730,
+    "yearly": 4250,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.001,
+     0.016
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "disc",
+     "ipFree": 30,
+     "dep": [
+      "step",
+      5000,
+      19.95
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.5,
+       "est"
+      ],
+      "woolworths": [
+       0.5,
+       "est"
+      ]
+     },
+     "grocQ": 1,
+     "grocCap": 2500,
+     "care": {
+      "clicks": [
+       0.25,
+       "est"
+      ],
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "careQ": 1,
+     "baby": {
+      "dischem": [
+       0.25,
+       "est"
+      ]
+     },
+     "fuel": {
+      "bp": [
+       0.15,
+       "est"
+      ],
+      "shell": [
+       0.15,
+       "est"
+      ]
+     },
+     "ride": [
+      0.15,
+      "est"
+     ],
+     "fuelRideCap": 1000,
+     "loc": {
+      "r": [
+       0.5,
+       "est"
+      ],
+      "n": 6,
+      "then": 0.1
+     },
+     "intl": {
+      "r": [
+       0.5,
+       "est"
+      ],
+      "n": 2,
+      "then": 0.1
+     },
+     "hotel": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "car": [
+      0.25,
+      "est",
+      0.1
+     ],
+     "spend": [
+      0.0067,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "absa-transact",
+   "bank": "Absa",
+   "name": "Transact",
+   "min_annual_income": 0,
+   "max_annual_income": 36000,
+   "monthly_fee": 7.5,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "Listed for income of R36,000 a year or less. Ask Absa whether it applies this limit if you earn more.",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R36,000 or less"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 1.5% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 1.5% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R7.5"
+    ]
+   ],
+   "rules": {
+    "fee": 7.5,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "t",
+      11,
+      2000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 3.5,
+     "eft": 2,
+     "ip": "absa",
+     "dep": [
+      "h",
+      0,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.015,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.015,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "absa-flexi",
+   "bank": "Absa",
+   "name": "Flexi",
+   "min_annual_income": 36000,
+   "max_annual_income": null,
+   "monthly_fee": 65,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R36,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 1.5% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 1.5% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R65"
+    ]
+   ],
+   "rules": {
+    "fee": 65,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      0,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      0,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.015,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.015,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "absa-flexi-cc",
+   "bank": "Absa",
+   "name": "Flexi with credit card",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 134,
+   "overdraft_fee": null,
+   "needs_credit_card": true,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 3% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 3% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R134"
+    ]
+   ],
+   "rules": {
+    "fee": 134,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      0,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      0,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.03,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.03,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "absa-gold",
+   "bank": "Absa",
+   "name": "Gold Value Bundle",
+   "min_annual_income": 48000,
+   "max_annual_income": null,
+   "monthly_fee": 150,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R48,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 20% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 1.33% back, on up to R15,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R150"
+    ]
+   ],
+   "rules": {
+    "fee": 150,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      2000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.0133,
+      "absaD"
+     ],
+     "spendCap": 15000
+    }
+   }
+  },
+  {
+   "slug": "absa-gold-cc",
+   "bank": "Absa",
+   "name": "Gold Value Bundle with credit card",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 155,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 40% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Bidvest lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 1.33% back, on up to R15,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R155"
+    ]
+   ],
+   "rules": {
+    "fee": 155,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      2000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.0133,
+      "absaD"
+     ],
+     "spendCap": 15000
+    }
+   }
+  },
+  {
+   "slug": "absa-ult",
+   "bank": "Absa",
+   "name": "Ultimate",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 115,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 20% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "2 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 1.33% back, on up to R15,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R115"
+    ]
+   ],
+   "rules": {
+    "fee": 115,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      3000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.0133,
+      "absaD"
+     ],
+     "spendCap": 15000
+    }
+   }
+  },
+  {
+   "slug": "absa-ult-cc",
+   "bank": "Absa",
+   "name": "Ultimate with credit card",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 115,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 40% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "4 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 1.33% back, on up to R15,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R115"
+    ]
+   ],
+   "rules": {
+    "fee": 115,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      3000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.0133,
+      "absaD"
+     ],
+     "spendCap": 15000
+    }
+   }
+  },
+  {
+   "slug": "absa-ultplus",
+   "bank": "Absa",
+   "name": "Ultimate Plus",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 230,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "7 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2.4% back, on up to R25,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R230"
+    ]
+   ],
+   "rules": {
+    "fee": 230,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      7000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      7000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.3,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.024,
+      "absaD"
+     ],
+     "spendCap": 25000
+    }
+   }
+  },
+  {
+   "slug": "absa-ultplus-cc",
+   "bank": "Absa",
+   "name": "Ultimate Plus with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 230,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 60% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 60% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "14 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2.4% back, on up to R25,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R230"
+    ]
+   ],
+   "rules": {
+    "fee": 230,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      7000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      7000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.6,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.6,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.024,
+      "absaD"
+     ],
+     "spendCap": 25000
+    }
+   }
+  },
+  {
+   "slug": "absa-prem",
+   "bank": "Absa",
+   "name": "Premium Banking Bundle",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 255,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 2.4% back, on up to R25,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R255"
+    ]
+   ],
+   "rules": {
+    "fee": 255,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      3000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.3,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.024,
+      "absaD"
+     ],
+     "spendCap": 25000
+    }
+   }
+  },
+  {
+   "slug": "absa-prem-cc",
+   "bank": "Absa",
+   "name": "Premium Banking Bundle with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 265,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 60% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 60% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "12 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2.4% back, on up to R25,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R265"
+    ]
+   ],
+   "rules": {
+    "fee": 265,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.7
+     ],
+     "other": [
+      "h",
+      10,
+      2.7
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "fh",
+      3000,
+      2.7
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.6,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.6,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.024,
+      "absaD"
+     ],
+     "spendCap": 25000
+    }
+   }
+  },
+  {
+   "slug": "absa-ultpriv",
+   "bank": "Absa",
+   "name": "Ultimate Private",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 500,
+   "overdraft_fee": 0,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 40% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "6 visits a year to lounges worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 3% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R500"
+    ]
+   ],
+   "rules": {
+    "fee": 500,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "free"
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.03,
+      "absaD"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "absa-ultpriv-cc",
+   "bank": "Absa",
+   "name": "Ultimate Private with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 500,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "24 Bidvest visits, plus 6 worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 3% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R500"
+    ]
+   ],
+   "rules": {
+    "fee": 500,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "free"
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.8,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.8,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.03,
+      "absaD"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "absa-priv",
+   "bank": "Absa",
+   "name": "Private Banking",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 500,
+   "overdraft_fee": 0,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 4.5% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 4.5% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 40% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 4.5% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "6 visits a year to lounges worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 3% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R500"
+    ]
+   ],
+   "rules": {
+    "fee": 500,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "free"
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.045,
+       "absaD"
+      ],
+      "picknpay": [
+       0.045,
+       "absaD"
+      ],
+      "woolworths": [
+       0.045,
+       "absaD"
+      ],
+      "foodlovers": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.045,
+       "absaD"
+      ],
+      "shell": [
+       0.045,
+       "absaD"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.045,
+      "absaD"
+     ],
+     "loc": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.03,
+      "absaD"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "absa-priv-cc",
+   "bank": "Absa",
+   "name": "Private Banking with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 500,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, Pick n Pay, Woolworths, Food Lover's Market, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 30% back: Sasol, Shell, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 12 flights a year, max R1,000 each"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 2 bookings a year, max R10,000 each"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 30% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "24 Bidvest visits, plus 6 worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 3% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R500"
+    ]
+   ],
+   "rules": {
+    "fee": 500,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "absa",
+     "dep": [
+      "free"
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "absaC"
+      ],
+      "picknpay": [
+       0.3,
+       "absaC"
+      ],
+      "woolworths": [
+       0.3,
+       "absaC"
+      ],
+      "foodlovers": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "grocCap": 3000,
+     "fuel": {
+      "sasol": [
+       0.3,
+       "absaC"
+      ],
+      "shell": [
+       0.3,
+       "absaC"
+      ]
+     },
+     "fuelCap": 3000,
+     "car": [
+      0.3,
+      "absaC"
+     ],
+     "loc": {
+      "r": [
+       0.8,
+       "est"
+      ],
+      "n": 12,
+      "each": 1000
+     },
+     "intl": {
+      "r": [
+       0.8,
+       "est"
+      ],
+      "n": 2,
+      "each": 10000
+     },
+     "spend": [
+      0.03,
+      "absaD"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "capitec",
+   "bank": "Capitec",
+   "name": "Main Account (Global One)",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 7.5,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "20% off Uber One subscriptions; 25% off selected ANEW hotels",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "15% back: Dis-Chem"
+    ],
+    [
+     "Baby essentials",
+     "15% back: Dis-Chem"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "20% off Uber One subscriptions"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "25% off selected ANEW hotels"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "2%"
+    ],
+    [
+     "Monthly fee",
+     "R7.5"
+    ]
+   ],
+   "rules": {
+    "fee": 7.5,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0.02,
+     0.02
+    ],
+    "tx": {
+     "own": [
+      "k",
+      10
+     ],
+     "other": [
+      "k",
+      10
+     ],
+     "till": 2,
+     "deb": 3,
+     "eft": 2,
+     "ip": [
+      "flat",
+      6
+     ],
+     "dep": [
+      "h",
+      0,
+      1.4
+     ]
+    },
+    "rewards": {
+     "care": {
+      "dischem": [
+       0.15,
+       0
+      ]
+     },
+     "baby": {
+      "dischem": [
+       0.15,
+       0
+      ]
+     },
+     "spend": null
+    }
+   }
+  },
+  {
+   "slug": "capitec-cc",
+   "bank": "Capitec",
+   "name": "Main Account with credit card",
+   "min_annual_income": 36000,
+   "max_annual_income": null,
+   "monthly_fee": 57.5,
+   "overdraft_fee": null,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "20% off Uber One subscriptions; 25% off selected ANEW hotels",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R36,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "15% back: Dis-Chem"
+    ],
+    [
+     "Baby essentials",
+     "15% back: Dis-Chem"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "20% off Uber One subscriptions"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "25% off selected ANEW hotels"
+    ],
+    [
+     "Airport lounges",
+     "12 local and 12 international visits a year"
+    ],
+    [
+     "General card spend",
+     "1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "2%"
+    ],
+    [
+     "Monthly fee",
+     "R57.5"
+    ]
+   ],
+   "rules": {
+    "fee": 57.5,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0.02,
+     0.02
+    ],
+    "tx": {
+     "own": [
+      "k",
+      10
+     ],
+     "other": [
+      "k",
+      10
+     ],
+     "till": 2,
+     "deb": 3,
+     "eft": 2,
+     "ip": [
+      "flat",
+      6
+     ],
+     "dep": [
+      "h",
+      0,
+      1.4
+     ]
+    },
+    "rewards": {
+     "care": {
+      "dischem": [
+       0.15,
+       0
+      ]
+     },
+     "baby": {
+      "dischem": [
+       0.15,
+       0
+      ]
+     },
+     "spend": [
+      0.01,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "fnb-easy",
+   "bank": "FNB",
+   "name": "Easy (pay as you use)",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 8,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "R80 Clicks Clinic voucher every three months; 99c bread at Pick n Pay",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Pick n Pay voucher of up to R25 a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "4.55% on up to R7,000"
+    ],
+    [
+     "Monthly fee",
+     "R8"
+    ]
+   ],
+   "rules": {
+    "fee": 8,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0.0455,
+     0.0455,
+     7000
+    ],
+    "tx": {
+     "own": [
+      "k",
+      12
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": 3,
+     "deb": 3.5,
+     "eft": 2,
+     "ip": [
+      "flat",
+      3.5
+     ],
+     "dep": [
+      "h",
+      0,
+      1.8
+     ]
+    },
+    "rewards": {
+     "voucher": {
+      "picknpay": 25
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-easy-b",
+   "bank": "FNB",
+   "name": "Easy (bundle)",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 77,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "R120 Clicks Clinic voucher every three months; 99c bread at Pick n Pay",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Pick n Pay voucher of up to R100 a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "4.55% on up to R7,000"
+    ],
+    [
+     "Monthly fee",
+     "R77"
+    ]
+   ],
+   "rules": {
+    "fee": 77,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0.0455,
+     0.0455,
+     7000
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      1500,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      1500,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": [
+      "flat",
+      5
+     ],
+     "ipPool": 1000,
+     "dep": [
+      "fh",
+      2000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "voucher": {
+      "picknpay": 100
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-aspire",
+   "bank": "FNB",
+   "name": "Aspire Current",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 125,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: Pick n Pay, max R150 a month"
+    ],
+    [
+     "Personal care",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "2.3% back: Engen"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "R100 off, up to R1,000 a year"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R125"
+    ]
+   ],
+   "rules": {
+    "fee": 125,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      2000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": [
+      "flat",
+      5
+     ],
+     "ipPool": 2500,
+     "dep": [
+      "fh",
+      2000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "care": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "partnerMax": 150,
+     "fuel": {
+      "engen": [
+       0.023,
+       0
+      ]
+     },
+     "loc": {
+      "flat": 100,
+      "yearCap": 1000
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-aspire-cc",
+   "bank": "FNB",
+   "name": "Aspire Current with credit card",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 190,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: Pick n Pay, max R150 a month"
+    ],
+    [
+     "Personal care",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "2.3% back: Engen"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 20% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "R100 off, up to R1,000 a year"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Up to 2 SLOW visits a year if travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R190"
+    ]
+   ],
+   "rules": {
+    "fee": 190,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      2000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": [
+      "flat",
+      5
+     ],
+     "ipPool": 2500,
+     "dep": [
+      "fh",
+      2000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "care": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "partnerMax": 150,
+     "fuel": {
+      "engen": [
+       0.023,
+       0
+      ]
+     },
+     "loc": {
+      "flat": 100,
+      "yearCap": 1000
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-faspire",
+   "bank": "FNB",
+   "name": "Fusion Aspire",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 125,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: Pick n Pay, max R150 a month"
+    ],
+    [
+     "Personal care",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "2.3% back: Engen"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "R100 off, up to R1,000 a year"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Up to 2 SLOW visits a year if travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R125"
+    ]
+   ],
+   "rules": {
+    "fee": 125,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      2000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": [
+      "flat",
+      5
+     ],
+     "ipPool": 2500,
+     "dep": [
+      "fh",
+      2000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "care": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "partnerMax": 150,
+     "fuel": {
+      "engen": [
+       0.023,
+       0
+      ]
+     },
+     "loc": {
+      "flat": 100,
+      "yearCap": 1000
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-faspire-cc",
+   "bank": "FNB",
+   "name": "Fusion Aspire with credit card",
+   "min_annual_income": 84000,
+   "max_annual_income": null,
+   "monthly_fee": 190,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R84,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: Pick n Pay, max R150 a month"
+    ],
+    [
+     "Personal care",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 5% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "2.3% back: Engen"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 20% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "R100 off, up to R1,000 a year"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Up to 2 SLOW visits a year if travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R190"
+    ]
+   ],
+   "rules": {
+    "fee": 190,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      2000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      2000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": [
+      "flat",
+      5
+     ],
+     "ipPool": 2500,
+     "dep": [
+      "fh",
+      2000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "care": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.05,
+       "ebG"
+      ]
+     },
+     "partnerMax": 150,
+     "fuel": {
+      "engen": [
+       0.023,
+       0
+      ]
+     },
+     "loc": {
+      "flat": 100,
+      "yearCap": 1000
+     }
+    }
+   }
+  },
+  {
+   "slug": "fnb-fpremier",
+   "bank": "FNB",
+   "name": "Fusion Premier",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 260,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 40% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R5,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R5,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 8 SLOW visits a year, plus up to 12 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.5% back, on up to R30,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R260"
+    ]
+   ],
+   "rules": {
+    "fee": 260,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      3000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": "big",
+     "ipPool": 6000,
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ]
+     },
+     "grocCap": 3000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 5000,
+     "spend": [
+      0.015,
+      "est"
+     ],
+     "spendCap": 30000
+    }
+   }
+  },
+  {
+   "slug": "fnb-premier-b",
+   "bank": "FNB",
+   "name": "Premier Bundle",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 285,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 40% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R5,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R5,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 8 SLOW visits a year, plus up to 12 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.5% back, on up to R30,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R285"
+    ]
+   ],
+   "rules": {
+    "fee": 285,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      3000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": "big",
+     "ipPool": 6000,
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ]
+     },
+     "grocCap": 3000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 5000,
+     "spend": [
+      0.015,
+      "est"
+     ],
+     "spendCap": 30000
+    }
+   }
+  },
+  {
+   "slug": "fnb-premier",
+   "bank": "FNB",
+   "name": "Premier Current",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 285,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 40% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R5,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R5,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "SLOW lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 1.5% back, on up to R30,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R285"
+    ]
+   ],
+   "rules": {
+    "fee": 285,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      3000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": "big",
+     "ipPool": 6000,
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ]
+     },
+     "grocCap": 3000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 5000,
+     "spend": [
+      0.015,
+      "est"
+     ],
+     "spendCap": 30000
+    }
+   }
+  },
+  {
+   "slug": "fnb-premier-cc",
+   "bank": "FNB",
+   "name": "Premier Current with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 285,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay, on up to R3,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 40% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R5,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R5,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 8 SLOW visits a year, plus up to 12 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.5% back, on up to R30,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R285"
+    ]
+   ],
+   "rules": {
+    "fee": 285,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      3000,
+      3
+     ],
+     "deb": 0,
+     "eft": 2,
+     "ip": "big",
+     "ipPool": 6000,
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ]
+     },
+     "grocCap": 3000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 5000,
+     "spend": [
+      0.015,
+      "est"
+     ],
+     "spendCap": 30000
+    }
+   }
+  },
+  {
+   "slug": "fnb-fprivate",
+   "bank": "FNB",
+   "name": "Fusion Private Clients",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 475,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R6,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 60% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R10,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R10,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 20 SLOW visits a year, plus up to 18 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.8% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R475"
+    ]
+   ],
+   "rules": {
+    "fee": 475,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      8000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      8000,
+      3
+     ],
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 15000,
+     "dep": [
+      "fh",
+      8000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 6000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2500,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 10000,
+     "spend": [
+      0.018,
+      "est"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "fnb-private",
+   "bank": "FNB",
+   "name": "Private Clients Current",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 520,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R6,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 60% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R10,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R10,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "4 SLOW visits a year, plus up to 18 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.8% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R520"
+    ]
+   ],
+   "rules": {
+    "fee": 520,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      8000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      8000,
+      3
+     ],
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 15000,
+     "dep": [
+      "fh",
+      8000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 6000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2500,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 10000,
+     "spend": [
+      0.018,
+      "est"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "fnb-private-cc",
+   "bank": "FNB",
+   "name": "Private Clients Current with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 520,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R6,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 60% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R10,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R10,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 20 SLOW visits a year, plus up to 18 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 1.8% back, on up to R50,000 a month"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R520"
+    ]
+   ],
+   "rules": {
+    "fee": 520,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      8000,
+      2.8
+     ],
+     "other": [
+      "h",
+      12,
+      2.8
+     ],
+     "till": [
+      "pool",
+      8000,
+      3
+     ],
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 15000,
+     "dep": [
+      "fh",
+      8000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 6000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 2500,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 10000,
+     "spend": [
+      0.018,
+      "est"
+     ],
+     "spendCap": 50000
+    }
+   }
+  },
+  {
+   "slug": "fnb-fwealth",
+   "bank": "FNB",
+   "name": "Fusion Private Wealth",
+   "min_annual_income": 1800000,
+   "max_annual_income": null,
+   "monthly_fee": 655,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R1,800,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 36 SLOW and Bidvest Premier visits a year, plus up to 24 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R655"
+    ]
+   ],
+   "rules": {
+    "fee": 655,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "fnb-wealth",
+   "bank": "FNB",
+   "name": "Private Wealth Current",
+   "min_annual_income": 1800000,
+   "max_annual_income": null,
+   "monthly_fee": 690,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R1,800,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 24 visits a year when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R690"
+    ]
+   ],
+   "rules": {
+    "fee": 690,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "fnb-wealth-cc",
+   "bank": "FNB",
+   "name": "Private Wealth Current with credit card",
+   "min_annual_income": 1800000,
+   "max_annual_income": null,
+   "monthly_fee": 690,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R1,800,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 36 SLOW and Bidvest Premier visits a year, plus up to 24 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R690"
+    ]
+   ],
+   "rules": {
+    "fee": 690,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "rmb-fusion",
+   "bank": "RMB",
+   "name": "Fusion",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 655,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 36 SLOW and Bidvest Premier visits a year, plus up to 24 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R655"
+    ]
+   ],
+   "rules": {
+    "fee": 655,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "rmb",
+   "bank": "RMB",
+   "name": "Current",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 690,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 24 visits a year when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R690"
+    ]
+   ],
+   "rules": {
+    "fee": 690,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "rmb-cc",
+   "bank": "RMB",
+   "name": "Current with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 690,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: Pick n Pay; Up to 15% back: SPAR, on up to R10,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Baby essentials",
+     "Up to 15% back: Clicks"
+    ],
+    [
+     "Fuel",
+     "Up to 15.3% back: Engen, on up to R3,000 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 100% back on select devices bought on budget through the app"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "Up to 40% on car hire: Avis"
+    ],
+    [
+     "Airport lounges",
+     "Up to 36 SLOW and Bidvest Premier visits a year, plus up to 24 when travel is booked through eBucks"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R690"
+    ]
+   ],
+   "rules": {
+    "fee": 690,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "big",
+     "ipPool": 30000,
+     "dep": [
+      "fh",
+      20000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "picknpay": [
+       0.2,
+       "ebG"
+      ],
+      "spar": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "grocCap": 10000,
+     "care": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "baby": {
+      "clicks": [
+       0.15,
+       "ebG"
+      ]
+     },
+     "careCap": 3000,
+     "fuel": {
+      "engen": [
+       0.153,
+       "ebF"
+      ]
+     },
+     "fuelCap": 3000,
+     "shareCap": 0.2,
+     "car": [
+      0.4,
+      "est"
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "ebT"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000,
+     "spend": [
+      0.02,
+      "est"
+     ],
+     "spendCap": null
+    }
+   }
+  },
+  {
+   "slug": "investec",
+   "bank": "Investec",
+   "name": "Private Bank Account",
+   "min_annual_income": 800000,
+   "max_annual_income": null,
+   "monthly_fee": 705,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "Negotiated prices on selected flights, hotels and car hire",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R800,000 or more"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Negotiated prices"
+    ],
+    [
+     "International flights",
+     "Negotiated prices"
+    ],
+    [
+     "Accommodation and car hire",
+     "Negotiated prices"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited local and worldwide lounge visits"
+    ],
+    [
+     "General card spend",
+     "Up to 1.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.5%"
+    ],
+    [
+     "Monthly fee",
+     "R705"
+    ]
+   ],
+   "rules": {
+    "fee": 705,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.005,
+     0.005
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "free"
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "inv",
+     "dep": [
+      "h",
+      0,
+      1.53
+     ]
+    },
+    "rewards": {
+     "spend": [
+      0.0125,
+      "est"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-mi",
+   "bank": "Nedbank",
+   "name": "MiGoals",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 43,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R43 (R35 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 43,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 35,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "k",
+      12
+     ],
+     "other": [
+      "bk",
+      12,
+      12
+     ],
+     "till": 1,
+     "deb": 4,
+     "eft": 1,
+     "ip": [
+      "flat",
+      10
+     ],
+     "dep": [
+      "fh",
+      0,
+      2
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-mi-cc",
+   "bank": "Nedbank",
+   "name": "MiGoals with credit card",
+   "min_annual_income": 60000,
+   "max_annual_income": null,
+   "monthly_fee": 108,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R60,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R108 (R35 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 108,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 35,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "k",
+      12
+     ],
+     "other": [
+      "bk",
+      12,
+      12
+     ],
+     "till": 1,
+     "deb": 4,
+     "eft": 1,
+     "ip": [
+      "flat",
+      10
+     ],
+     "dep": [
+      "fh",
+      0,
+      2
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-plus",
+   "bank": "Nedbank",
+   "name": "MiGoals Plus",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 99,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R99"
+    ]
+   ],
+   "rules": {
+    "fee": 99,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fk",
+      2000,
+      12
+     ],
+     "other": [
+      "bk",
+      12,
+      12
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": [
+      "flat",
+      10
+     ],
+     "dep": [
+      "fh",
+      2000,
+      2
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-plus-cc",
+   "bank": "Nedbank",
+   "name": "MiGoals Plus with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 209,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R209"
+    ]
+   ],
+   "rules": {
+    "fee": 209,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fk",
+      2000,
+      12
+     ],
+     "other": [
+      "bk",
+      12,
+      12
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": [
+      "flat",
+      10
+     ],
+     "dep": [
+      "fh",
+      2000,
+      2
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-prem",
+   "bank": "Nedbank",
+   "name": "MiGoals Premium",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 250,
+   "overdraft_fee": 39,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "12 Bidvest domestic visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R250"
+    ]
+   ],
+   "rules": {
+    "fee": 250,
+    "yearly": 0,
+    "overdraft": 39,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fk",
+      4000,
+      12
+     ],
+     "other": [
+      "bk",
+      12,
+      12
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": [
+      "flat",
+      10
+     ],
+     "dep": [
+      "fh",
+      4000,
+      2
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pc",
+   "bank": "Nedbank",
+   "name": "Private Clients Bundle",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 470,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus 10 worldwide a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R470"
+    ]
+   ],
+   "rules": {
+    "fee": 470,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "nedP",
+     "dep": [
+      "fbh",
+      40000,
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pc-cc",
+   "bank": "Nedbank",
+   "name": "Private Clients Bundle with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 470,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus 10 worldwide a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R470"
+    ]
+   ],
+   "rules": {
+    "fee": 470,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "nedP",
+     "dep": [
+      "fbh",
+      40000,
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pcp",
+   "bank": "Nedbank",
+   "name": "Private Clients (pay as you transact)",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 242.08,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus 10 worldwide a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R242.08 (R35 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 242.08,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 35,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "h",
+      0,
+      2.75
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 12,
+     "eft": 7,
+     "ip": "nedP",
+     "dep": [
+      "h",
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pcp-cc",
+   "bank": "Nedbank",
+   "name": "Private Clients (pay as you transact) with credit card",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 421.08,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus 10 worldwide a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R421.08 (R35 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 421.08,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 35,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "h",
+      0,
+      2.75
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 12,
+     "eft": 7,
+     "ip": "nedP",
+     "dep": [
+      "h",
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-one",
+   "bank": "Nedbank",
+   "name": "Private ONE",
+   "min_annual_income": 750000,
+   "max_annual_income": null,
+   "monthly_fee": 470,
+   "overdraft_fee": 0,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R750,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus 10 worldwide a year"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0.75%"
+    ],
+    [
+     "Monthly fee",
+     "R470"
+    ]
+   ],
+   "rules": {
+    "fee": 470,
+    "yearly": 0,
+    "overdraft": 0,
+    "optional_rewards": 0,
+    "interest": [
+     0.0075,
+     0.0075
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "nedP",
+     "dep": [
+      "fbh",
+      40000,
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pw",
+   "bank": "Nedbank",
+   "name": "Private Wealth Bundle",
+   "min_annual_income": 2000000,
+   "max_annual_income": null,
+   "monthly_fee": 600,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R2,000,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 15% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 30% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 30% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus lounges worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R600"
+    ]
+   ],
+   "rules": {
+    "fee": 600,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "nedP",
+     "dep": [
+      "h",
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.15,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.3,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "ned-pw-cc",
+   "bank": "Nedbank",
+   "name": "Private Wealth Bundle with credit card",
+   "min_annual_income": 2000000,
+   "max_annual_income": null,
+   "monthly_fee": 600,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R2,000,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 30% back: Checkers, on up to R2,000 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "1% back: bp"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Up to 10% off in the Avo SuperShop"
+    ],
+    [
+     "Local flights",
+     "Up to 80% off, first 6 flights a year"
+    ],
+    [
+     "International flights",
+     "Up to 80% off, first 1 bookings a year"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited Bidvest visits, plus lounges worldwide"
+    ],
+    [
+     "General card spend",
+     "Up to 2% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R600"
+    ]
+   ],
+   "rules": {
+    "fee": 600,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "free"
+     ],
+     "other": [
+      "h",
+      12,
+      2.75
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "nedP",
+     "dep": [
+      "h",
+      5,
+      1.26
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "checkers": [
+       0.3,
+       "gbG"
+      ]
+     },
+     "grocCap": 2000,
+     "fuel": {
+      "bp": [
+       0.01,
+       0
+      ]
+     },
+     "loc": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 6
+     },
+     "intl": {
+      "r": [
+       0.3,
+       "gbT"
+      ],
+      "show": [
+       0.8,
+       1
+      ],
+      "n": 1
+     },
+     "spend": [
+      0.02,
+      "gbS"
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-mymo",
+   "bank": "Standard Bank",
+   "name": "MyMo",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 32.5,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Bidvest lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R32.5 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 32.5,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "t",
+      10,
+      2000,
+      2.8
+     ],
+     "other": [
+      "t",
+      10,
+      2000,
+      2.8
+     ],
+     "till": 0,
+     "deb": 3.5,
+     "eft": 2,
+     "ip": "sb",
+     "dep": [
+      "h",
+      0,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-achieva",
+   "bank": "Standard Bank",
+   "name": "Achieva",
+   "min_annual_income": 96000,
+   "max_annual_income": null,
+   "monthly_fee": 145,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R96,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Bidvest lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R145 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 145,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-achieva-cc",
+   "bank": "Standard Bank",
+   "name": "Achieva with credit card",
+   "min_annual_income": 96000,
+   "max_annual_income": null,
+   "monthly_fee": 209,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R96,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 15% off, R1,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 15% off, R1,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "6 Bidvest or Fluent Lounge visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R209 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 209,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      3000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      3000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.01,
+      "ucSC"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ],
+     "loc": {
+      "r": [
+       0.15,
+       "est"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.15,
+       "est"
+      ],
+      "n": 99
+     },
+     "flightCap": 1000
+    }
+   }
+  },
+  {
+   "slug": "sb-prestige",
+   "bank": "Standard Bank",
+   "name": "Prestige",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 285,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Bidvest lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R285 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 285,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      4000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      4000,
+      1.6
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-prestige-cc",
+   "bank": "Standard Bank",
+   "name": "Prestige with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 285,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: major food retailers; Up to 30% back: Checkers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 19.2% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R4,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 20% off, R4,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "6 Fluent Lounge and 6 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R285 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 285,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      4000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      4000,
+      1.6
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.2,
+       "ucC"
+      ],
+      "checkers": [
+       0.3,
+       "ucV"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.192,
+       "ucFC"
+      ]
+     },
+     "spend": [
+      0.01,
+      "ucSC"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 99
+     },
+     "flightCap": 4000
+    }
+   }
+  },
+  {
+   "slug": "sb-prestigep",
+   "bank": "Standard Bank",
+   "name": "Prestige (pay as you transact)",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 170,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Bidvest lounges at a fee per visit"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R170 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 170,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "h",
+      0,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 3.5,
+     "eft": 2,
+     "ip": "sb",
+     "dep": [
+      "h",
+      0,
+      1.6
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-prestigep-cc",
+   "bank": "Standard Bank",
+   "name": "Prestige (pay as you transact) with credit card",
+   "min_annual_income": 300000,
+   "max_annual_income": null,
+   "monthly_fee": 280,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R300,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: major food retailers; Up to 30% back: Checkers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 19.2% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 20% off, R4,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 20% off, R4,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "6 Fluent Lounge and 6 Bidvest visits a year"
+    ],
+    [
+     "General card spend",
+     "Up to 1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R280 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 280,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "h",
+      0,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 3.5,
+     "eft": 2,
+     "ip": "sb",
+     "dep": [
+      "h",
+      0,
+      1.6
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.2,
+       "ucC"
+      ],
+      "checkers": [
+       0.3,
+       "ucV"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.192,
+       "ucFC"
+      ]
+     },
+     "spend": [
+      0.01,
+      "ucSC"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ],
+     "loc": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.2,
+       "est"
+      ],
+      "n": 99
+     },
+     "flightCap": 4000
+    }
+   }
+  },
+  {
+   "slug": "sb-private",
+   "bank": "Standard Bank",
+   "name": "Private Banking",
+   "min_annual_income": 696000,
+   "max_annual_income": null,
+   "monthly_fee": 515,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R696,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "12 Fluent and Library Lounge visits"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R515 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 515,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      8000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      8000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-private-cc",
+   "bank": "Standard Bank",
+   "name": "Private Banking with credit card",
+   "min_annual_income": 696000,
+   "max_annual_income": null,
+   "monthly_fee": 515,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R696,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: major food retailers; Up to 30% back: Checkers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 19.2% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 25% off, R10,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 25% off, R10,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "12 visits each to Fluent, Library and Bidvest lounges"
+    ],
+    [
+     "General card spend",
+     "Up to 1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R515 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 515,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      8000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      8000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.2,
+       "ucC"
+      ],
+      "checkers": [
+       0.3,
+       "ucV"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.192,
+       "ucFC"
+      ]
+     },
+     "spend": [
+      0.01,
+      "ucSC"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ],
+     "loc": {
+      "r": [
+       0.25,
+       "est"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.25,
+       "est"
+      ],
+      "n": 99
+     },
+     "flightCap": 10000
+    }
+   }
+  },
+  {
+   "slug": "sb-sig",
+   "bank": "Standard Bank",
+   "name": "Signature",
+   "min_annual_income": 1100000,
+   "max_annual_income": null,
+   "monthly_fee": 665,
+   "overdraft_fee": 69,
+   "needs_credit_card": false,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R1,100,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 5% back: major food retailers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 3.8% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited local and worldwide lounge visits"
+    ],
+    [
+     "General card spend",
+     "Up to 0.25% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R665 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 665,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      12000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      12000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.05,
+       "ucD"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.038,
+       "ucFD"
+      ]
+     },
+     "spend": [
+      0.0025,
+      "ucSD"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "slug": "sb-sig-cc",
+   "bank": "Standard Bank",
+   "name": "Signature with credit card",
+   "min_annual_income": 1100000,
+   "max_annual_income": null,
+   "monthly_fee": 665,
+   "overdraft_fee": 69,
+   "needs_credit_card": true,
+   "includes_lounge": true,
+   "note": "",
+   "criteria": [
+    [
+     "Gross income a year",
+     "R1,100,000 or more"
+    ],
+    [
+     "Groceries",
+     "Up to 20% back: major food retailers; Up to 30% back: Checkers, on up to R2,500 of spend a month"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Up to 19.2% back: Caltex, on up to R2,500 of spend a month"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "International flights",
+     "Up to 40% off, R20,000 a year shared limit"
+    ],
+    [
+     "Accommodation and car hire",
+     "5% on car hire: Woodford"
+    ],
+    [
+     "Airport lounges",
+     "Unlimited local and worldwide lounge visits"
+    ],
+    [
+     "General card spend",
+     "Up to 1% back"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Included in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R665 (R25 of this is optional rewards)"
+    ]
+   ],
+   "rules": {
+    "fee": 665,
+    "yearly": 0,
+    "overdraft": 69,
+    "optional_rewards": 25,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "fh",
+      12000,
+      2.8
+     ],
+     "other": [
+      "h",
+      0,
+      2.8
+     ],
+     "till": 0,
+     "deb": 0,
+     "eft": 0,
+     "ip": "sb",
+     "dep": [
+      "fh",
+      12000,
+      1.8
+     ]
+    },
+    "rewards": {
+     "groc": {
+      "any": [
+       0.2,
+       "ucC"
+      ],
+      "checkers": [
+       0.3,
+       "ucV"
+      ]
+     },
+     "fuel": {
+      "caltex": [
+       0.192,
+       "ucFC"
+      ]
+     },
+     "spend": [
+      0.01,
+      "ucSC"
+     ],
+     "grocCap": 2500,
+     "fuelCap": 2500,
+     "shareCap": 0.2,
+     "car": [
+      0.05,
+      0
+     ],
+     "loc": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 99
+     },
+     "intl": {
+      "r": [
+       0.4,
+       "est"
+      ],
+      "n": 99
+     },
+     "flightCap": 20000
+    }
+   }
+  },
+  {
+   "slug": "gotyme",
+   "bank": "GoTyme",
+   "name": "EveryDay",
+   "min_annual_income": 0,
+   "max_annual_income": null,
+   "monthly_fee": 0,
+   "overdraft_fee": null,
+   "needs_credit_card": false,
+   "includes_lounge": false,
+   "note": "GoTyme was formerly TymeBank.",
+   "criteria": [
+    [
+     "Gross income a year",
+     "No requirement"
+    ],
+    [
+     "Groceries",
+     "Not available"
+    ],
+    [
+     "Personal care",
+     "Not available"
+    ],
+    [
+     "Baby essentials",
+     "Not available"
+    ],
+    [
+     "Fuel",
+     "Not available"
+    ],
+    [
+     "Ride hailing",
+     "Not available"
+    ],
+    [
+     "Apple products",
+     "Not available"
+    ],
+    [
+     "Local flights",
+     "Not available"
+    ],
+    [
+     "International flights",
+     "Not available"
+    ],
+    [
+     "Accommodation and car hire",
+     "Not available"
+    ],
+    [
+     "Airport lounges",
+     "Not available"
+    ],
+    [
+     "General card spend",
+     "Not available"
+    ],
+    [
+     "Current account",
+     "Included"
+    ],
+    [
+     "Credit card",
+     "Not in this option"
+    ],
+    [
+     "Interest on a positive balance",
+     "0%"
+    ],
+    [
+     "Monthly fee",
+     "R0"
+    ]
+   ],
+   "rules": {
+    "fee": 0,
+    "yearly": 0,
+    "overdraft": null,
+    "optional_rewards": 0,
+    "interest": [
+     0,
+     0
+    ],
+    "tx": {
+     "own": [
+      "k",
+      10
+     ],
+     "other": [
+      "k",
+      10
+     ],
+     "till": 3,
+     "deb": 0,
+     "eft": 0,
+     "ip": "go",
+     "dep": [
+      "h",
+      0,
+      1
+     ]
+    },
+    "rewards": {}
+   }
+  }
+ ]
+}

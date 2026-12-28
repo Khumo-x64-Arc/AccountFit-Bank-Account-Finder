@@ -1,0 +1,52 @@
+# Render Blueprint: one Docker web service and one PostgreSQL database.
+# In Render: New > Blueprint, then choose this repository. Render asks for each value marked "sync: false".
+
+services:
+  - type: web
+    name: accountfit
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: frankfurt # the closest Render region to South Africa. It can't be changed later.
+    plan: free # sleeps after 15 idle minutes. Use 0.5c-512mb before taking real payments.
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: accountfit-db
+          property: connectionString
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_DEBUG
+        value: "0"
+      # Render sits behind Cloudflare, which sets this header itself. The PayFast check and login limit need it.
+      - key: CLIENT_IP_HEADER
+        value: CF-Connecting-IP
+      # Shown in the privacy notice. The app won't start until all of them are filled in.
+      - key: OPERATOR_NAME
+        sync: false
+      - key: OPERATOR_ADDRESS
+        sync: false
+      - key: OPERATOR_EMAIL
+        sync: false
+      - key: OPERATOR_INFORMATION_OFFICER
+        sync: false
+      - key: OPERATOR_HOSTING
+        value: Render, in Frankfurt, Germany
+      # The chat. Leave it blank to keep the chat switched off.
+      - key: GROQ_API_KEY
+        sync: false
+      # PayFast. Use sandbox details while PAYFAST_SANDBOX is 1.
+      - key: PAYFAST_SANDBOX
+        value: "1"
+      - key: PAYFAST_MERCHANT_ID
+        sync: false
+      - key: PAYFAST_MERCHANT_KEY
+        sync: false
+      - key: PAYFAST_PASSPHRASE
+        sync: false
+
+databases:
+  - name: accountfit-db
+    region: frankfurt
+    plan: free # expires after 30 days. Use 0.1c-256mb or larger to keep real data.
+    ipAllowList: [] # reachable only from your Render services
