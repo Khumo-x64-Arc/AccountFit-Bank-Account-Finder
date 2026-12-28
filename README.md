@@ -38,7 +38,7 @@ You need Node 22.22.3 or newer (22.x), or 24.15 or newer. Keep Django running, t
 
 ## Payments (PayFast)  
 <p align = "center"> 
- <img src = "external/payfast.jpeg alt= "payfast logo" height= 130> 
+ <img src = "external/payfast.jpeg" alt= "payfast logo" height= 130> 
 </p>
 
 AccountFit uses a PayFast API  as the online payment gateaway. 
@@ -47,7 +47,7 @@ A payment counts only after four checks: PayFast's signature, its server address
 ## The chatbot and the staff agent (Groq)
 
 <p align = "center"> 
- <img src = "external/groq.png alt= "groq logo" height= 130> 
+ <img src = "external/groq.png" alt= "groq logo" height= 130> 
 </p>
 Account fit uses a Groq API for its chatbot, which has guardrails and saves user chat history (provided they have signed up for an account). The app still runs without an API Key.
 
