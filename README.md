@@ -8,9 +8,9 @@ A Django and Angular app that shows which South African bank accounts someone qu
 Account Fit ranks the most compatible banking account in a tiered list similar to a Spotify playlist. The main premise of this application is to give the consumer a simple and easy way to determine which accounts they qualify without having to visit every single banking app and manually do a comparison and calculate potential savings and rewards.  
 
 <p align= "center">
- <img src="external/1-landing.png" alt="Image of Landing Page" height="130"> 
+ <img src="external/1-landing.png" alt="Image of Landing Page" height="200"> 
   &nbsp;&nbsp;&nbsp;&nbsp;
- <img src="external/Home_Screen.png" alt="Image of Home Scree Logo" height="130"> 
+ <img src="external/Home_Screen.png" alt="Image of Home Scree Logo" height="200"> 
  </p>
 
 
